@@ -13,5 +13,6 @@ subtitle: "Communications analogiques et canaux de propagation"
 - [Séance 4 - Signaux passe-bande et enveloppe complexe](/assets/cours/ETE5-CNUM1/ete5-cnum1-s4.pdf)
 - [Séance 5 - Architectures et modulations d’amplitude](/assets/cours/ETE5-CNUM1/ete5-cnum1-s5.pdf)
 - [Séance 6 - Modulations angulaires, effet du canal et synthèse](/assets/cours/ETE5-CNUM1/ete5-cnum1-s6.pdf)
-- [Sujet de TD](/assets/cours/ETE5-CNUM1/ete5-cnum1-td.pdf)
+- [Sujet de TD1](/assets/cours/ETE5-CNUM1/ete5-cnum1-td1.pdf)
+- [Sujet de TD2](/assets/cours/ETE5-CNUM1/ete5-cnum1-td2.pdf)
 
